@@ -1,0 +1,50 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: blanchedalmond;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+}
+/* Specific login styles */
+main{
+    flex: 1;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 4px 6px;
+    color: white;
+    background-color: brown;
+}
+footer{
+    display: flex;
+    justify-content: center;
+    font-size: small;
+}
+/* Form style */
+#login-head{
+    margin: 0;
+    justify-content: center;
+}
+#login-head h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+fieldset{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    border: thin solid black;
+    box-shadow: 3px 3px 3px lightslategray;
+    margin: 0;
+}
+.form-container{
+    width: 25%;
+    margin: 0 auto;
+}
+.form-row{
+    margin: 20px 0;
+    display: flex;
+    flex-direction: column;
+}
