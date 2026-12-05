@@ -6,16 +6,11 @@ document.getElementById('signup-form').addEventListener('submit',function(event)
     const email = document.getElementById('email').value;
     // Ensure the ID is unique from the name
     const password = document.getElementById('pass').value;
-    const age = document.getElementById('age').value;
     const birthdate = document.getElementById('bdate').value;
     const message = document.getElementById('message');
 
     if (!personname || !email){
         alert("You need a name and an email.");
-        return;
-    }
-    if(!age || age < 18 || age > 110){
-        alert("Submitted age must be between 18 and 110.");
         return;
     }
     if(!password || password.length < 5){
@@ -26,7 +21,6 @@ document.getElementById('signup-form').addEventListener('submit',function(event)
         name: personname,
         email: email,
         password: password,
-        age: age,
         birthdate: birthdate
     };
     console.log(formData);
@@ -48,4 +42,7 @@ document.getElementById('signup-form').addEventListener('submit',function(event)
     };
     xhr.send(JSON.stringify(formData));
     // alert('Success: ${firstName} ${lastName}');
+    
+    // Used AI here for redirect
+    window.location.href = "index.html";
 });
