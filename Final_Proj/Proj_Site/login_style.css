@@ -22,6 +22,8 @@ footer{
     display: flex;
     justify-content: center;
     font-size: small;
+    color: white;
+    background-color: brown;
 }
 /* Form style */
 #login-head{
@@ -37,11 +39,12 @@ fieldset{
     justify-content: center;
     border: thin solid black;
     box-shadow: 3px 3px 3px lightslategray;
-    margin: 0;
 }
 .form-container{
     width: 25%;
     margin: 0 auto;
+    box-sizing: border-box;
+    padding: 3em;
 }
 .form-row{
     margin: 20px 0;
