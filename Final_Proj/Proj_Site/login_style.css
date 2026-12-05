@@ -4,19 +4,18 @@ body{
     display: flex;
     flex-direction: column;
     min-height: 100vh;
-
 }
 /* Specific login styles */
-main{
-    flex: 1;
-}
 header{
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: flex-start;
     padding: 4px 6px;
     color: white;
     background-color: brown;
+}
+main{
+    justify-items: center;
 }
 footer{
     display: flex;
@@ -32,17 +31,16 @@ footer{
 }
 #login-head h1{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
 }
 fieldset{
-    display: flex;
     width: 100%;
-    justify-content: center;
+    display: block;
     border: thin solid black;
     box-shadow: 3px 3px 3px lightslategray;
 }
 .form-container{
     width: 25%;
-    margin: 0 auto;
     box-sizing: border-box;
     padding: 3em;
 }
@@ -50,4 +48,27 @@ fieldset{
     margin: 20px 0;
     display: flex;
     flex-direction: column;
+}
+@media ONLY screen AND (max-width: 500px) {
+    body{
+        width: 100%;
+        margin: 0 auto;
+        box-sizing: border-box;
+    }
+    main,header,footer,#login-head{
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box; 
+    }
+    fieldset{
+        width: 100%;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    .form-container{
+        width: 100%;
+        margin: 0 auto;
+        box-sizing: border-box;
+    }
 }
